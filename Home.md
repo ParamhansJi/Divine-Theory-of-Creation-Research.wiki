@@ -1,5 +1,3 @@
-### Welcome to the Divine-Theory-of-Creation-Research wiki!
-
 # 🕊️ Divine Theory of Creation: Official Wiki
 
 Welcome to the official Wiki of the **Divine Theory of Creation Research**, an open knowledge base curated by **Paramhans Ji**, founder of the True Religion Mission. This space is dedicated to documenting, refining, and disseminating the metaphysical, mathematical, historical, and spiritual dimensions of the **Divine Creation Theory**.

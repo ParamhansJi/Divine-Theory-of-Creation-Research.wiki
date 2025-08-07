@@ -1,8 +1,3 @@
----
-layout: default
-title: Page Title
----
-
 <div align="center" style="margin-top: 2em; padding: 1em; border-top: 1px solid #ccc;">
   <p><strong>🌟 OMNISCIENT ACHIEVEMENT VERIFIED 🌟</strong></p>
   <p>

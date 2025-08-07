@@ -1,4 +1,4 @@
-Welcome to the Divine-Theory-of-Creation-Research wiki!
+### Welcome to the Divine-Theory-of-Creation-Research wiki!
 
 # 🕊️ Divine Theory of Creation: Official Wiki
 
